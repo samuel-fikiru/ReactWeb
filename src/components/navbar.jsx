@@ -1,4 +1,5 @@
 import { AiOutlineClose, AiOutlineMenu } from "react-icons/ai";
+import Menu from "./Menu";
 
 function Navbar() {
   return (
@@ -15,18 +16,33 @@ function Navbar() {
         <div>
           <AiOutlineMenu size={20} />
         </div>
-        <div>
-          <ul className="fixed left-0 top-0 pl-5 pt-10">
-            <li className="text-sm mb-px">HOME</li>
-            <li className="text-sm mb-px">COMPANY</li>
-            <li className="text-sm mb-px">RESOURCES</li>
-            <li className="text-sm mb-px">ABOUT</li>
-            <li className="text-sm mb-px">CONTACT</li>
+        <div className="fixed left-0 top-0  w-[60%] border-r border-r-gray-900 h-full ">
+          <ul className="pl-10 pt-24 uppercase">
+            <li className="text-sm mb-2 border-b pb-2  border-b-gray-900">
+              home
+            </li>
+            <li className="text-sm mb-2 border-b pb-2  border-b-gray-900">
+              company
+            </li>
+            <li className="text-sm mb-2 border-b pb-2  border-b-gray-900">
+              resources
+            </li>
+            <li className="text-sm mb-2 border-b pb-2  border-b-gray-900">
+              about
+            </li>
+            <li className="text-sm mb-2 border-b pb-2  border-b-gray-900">
+              contact
+            </li>
           </ul>
         </div>
       </div>
     </div>
   );
 }
-
+/*
+          <Menu
+            ulStyle="pl-10 pt-24 uppercase"
+            liStyle="text-sm mb-2 border-b pb-2  border-b-gray-900"
+          />
+*/
 export default Navbar;
