@@ -3,7 +3,7 @@ import Menu from "./Menu";
 
 function Navbar() {
   return (
-    <div className="text-white flex  justify-between max-w-[1200px] mx-auto  items-center h-20 p-10">
+    <div className="text-white flex  justify-between max-w-300 mx-auto  items-center h-20 p-10">
       <h1 className="w-full text-3xl font-bold  text-[#00df9a]">React.</h1>
       <div>
         <ul className="flex justify-evenly hidden gap-5">
@@ -16,8 +16,12 @@ function Navbar() {
         <div>
           <AiOutlineMenu size={20} />
         </div>
-        <div className="fixed left-0 top-0  w-[60%] border-r border-r-gray-900 h-full ">
-          <ul className="pl-10 pt-24 uppercase">
+        <div className="fixed left-0 top-0  w-[60%] border-r border-r-gray-900 h-full bg-[#000300]">
+          <h1 className="w-full text-3xl font-bold  text-[#00df9a] p-5">
+            React.
+          </h1>
+
+          <ul className="pl-5 pt-15 uppercase">
             <li className="text-sm mb-2 border-b pb-2  border-b-gray-900">
               home
             </li>
