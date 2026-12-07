@@ -12,14 +12,14 @@ function Navbar() {
     <div className="text-white flex  justify-between max-w-300 mx-auto  items-center h-20 p-10">
       <h1 className="w-full text-3xl font-bold  text-[#00df9a]">React.</h1>
       <div>
-        <ul className="flex justify-evenly hidden gap-5">
+        <ul className="hidden md:flex justify-evenly gap-5">
           <li className="text-sm">HOME</li>
           <li className="text-sm">COMPANY</li>
           <li className="text-sm">RESOURCES</li>
           <li className="text-sm">ABOUT</li>
           <li className="text-sm">CONTACT</li>
         </ul>
-        <div onClick={handleNav}>
+        <div onClick={handleNav} className="block md:hidden">
           {nav ? <AiOutlineClose size={20} /> : <AiOutlineMenu size={20} />}
         </div>
 
