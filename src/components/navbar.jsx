@@ -1,7 +1,15 @@
+import { useState } from "react";
 import { AiOutlineClose, AiOutlineMenu } from "react-icons/ai";
 import Menu from "./Menu";
 
 function Navbar() {
+
+  const [nav, setNav] = useState(false);
+  const handleNav = ()=> {
+    setNav(!nav)
+  }
+
+
   return (
     <div className="text-white flex  justify-between max-w-300 mx-auto  items-center h-20 p-10">
       <h1 className="w-full text-3xl font-bold  text-[#00df9a]">React.</h1>
@@ -13,10 +21,13 @@ function Navbar() {
           <li className="text-sm">ABOUT</li>
           <li className="text-sm">CONTACT</li>
         </ul>
-        <div>
-          <AiOutlineMenu size={20} />
+        <div onClick={handleNav}>
+          {nav? <AiOutlineClose size={20}/>: <AiOutlineMenu size={20} /> }
+          
         </div>
-        <div className="fixed left-0 top-0  w-[60%] border-r border-r-gray-900 h-full bg-[#000300]">
+
+        
+        <div className={nav? ' fixed left-0 top-0  w-[60%] border-r border-r-gray-900 h-full bg-[#000300]': ' fixed left-0 top-0  w-[60%] border-r border-r-gray-900 h-full bg-[#000300] hidden'}>
           <h1 className="w-full text-3xl font-bold  text-[#00df9a] p-5">
             React.
           </h1>
