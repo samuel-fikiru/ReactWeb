@@ -1,5 +1,5 @@
 import React from "react";
-import { Typed } from "react-typed";
+import { ReactTyped, Typed } from "react-typed";
 
 function Hero() {
   return (
@@ -8,17 +8,17 @@ function Hero() {
         <p className="uppercase text-[#00df9a] font-bold">
           Growing with data analytics
         </p>
-        <h1 className="font-bold text-2xl sm:text-4xl md:text-6xl md:py-6 lg:text-7xl">
+        <h1 className="font-bold text-4xl sm:text-5xl md:text-7xl md:py-6">
           Grow with data.
         </h1>
-        <div>
-          <p className="text-sm sm:text-lg md:text-xl lg:text-2xl font-bold">
+        <div className="flex justify-center align-center">
+          <p className="text-xl sm:text-4xl md:text-5xl  font-bold pr-2">
             Fast, flexible financing for
           </p>
-          <Typed
+          <ReactTyped className="font-bold text-gray-500 text-xl sm:text-4xl md:text-5xl " 
             strings={["BTB", "BTC", "SASS"]}
-            typeSpeed={120}
-            backSpeed={120}
+            typeSpeed={100}
+            backSpeed={140}
             loop
           />
         </div>
