@@ -23,11 +23,11 @@ function Hero() {
             loop
           />
         </div>
-        <p className="text-gray-500 md:2xl text-lg px-5 font-bold text-center md:py-3">
+        <p className="text-gray-500 md:2xl text-md px-5 font-bold text-center md:py-3">
           Monitor your data anayltics to increase revenue for BTB, BTC & SASS
           platforms.
         </p>
-        <button className="text-black font-bold bg-[#3efabe] text-md py-2 rounded w-40">
+        <button className="text-black text-sm font-bold bg-[#3efabe] py-1 rounded w-35 mt-3">
           Get Started
         </button>
       </div>
